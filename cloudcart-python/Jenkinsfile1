@@ -10,7 +10,9 @@
 // Jenkins needs git and docker, plus python3 with venv on the machine that runs it (see deploy/jenkins/).
 
 def isMain() {
-    return env.BRANCH_NAME == 'main' || env.GIT_BRANCH == 'origin/main' || env.GIT_BRANCH == 'main'
+    return env.BRANCH_NAME == 'main' || 
+    env.GIT_BRANCH == 'origin/main' || 
+    env.GIT_BRANCH == 'main'
 }
 
 pipeline {
